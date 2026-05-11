@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PUBG Mobile: Grand Wiki - Ultimate Edition</title>
+    <style>
+        :root {
+            --primary: #f59e0b;
+            --dark-bg: #0b0f1a;
+            --card-bg: #161b28;
+            --accent: #2563eb;
+        }
+
+        body {
+            background-color: var(--dark-bg);
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            margin: 0;
+            scroll-behavior: smooth;
+            line-height: 1.6;
+        }
+
+        /* Naviqasiya */
+        nav {
+            background: rgba(11, 15, 26, 0.95);
+            padding: 20px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            display: flex;
+            justify-content: center;
+            border-bottom: 2px solid var(--primary);
+            z-index: 1000;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover { color: var(--primary); }
+
+        /* Header */
+        header {
+            height: 450px;
+            background: linear-gradient(to bottom, rgba(11,15,26,0.5), var(--dark-bg)), url('https://wstatic-prod.pubg.com/web/live/static/og/og-image-pubg-mobile.jpg');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding-top: 60px;
+        }
+
+        header h1 {
+            font-size: 5rem;
+            color: var(--primary);
+            margin: 0;
+            text-shadow: 0 0 20px rgba(245, 158, 11, 0.6);
+        }
+
+        .content-wrap {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        h2 {
+            border-left: 5px solid var(--primary);
+            padding-left: 15px;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        .wiki-card {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            border: 1px solid #2d3748;
+        }
+
+        /* Xəritə Şəkilləri */
+        .maps-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .map-item {
+            background: #1f2937;
+            padding: 10px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .map-img {
+            width: 100%;
+            height: 180px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+
+        /* Silahlar Cədvəli */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #2d3748;
+        }
+
+        th { color: var(--primary); }
+
+        /* Yükləmə Bölməsi */
+        .download-hero {
+            background: linear-gradient(135deg, #f59e0b, #d97706);
+            padding: 60px 20px;
+            border-radius: 20px;
+            text-align: center;
+            color: #000;
+            margin: 50px 0;
+        }
+
+        .btn-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .dl-btn {
+            background: #000;
+            color: #fff;
+            padding: 18px 35px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-size: 1.2rem;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: 0.3s;
+        }
+
+        .dl-btn:hover {
+            transform: scale(1.1);
+            background: #222;
+        }
+
+        footer {
+            text-align: center;
+            padding: 50px;
+            color: #4b5563;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="#history">Haqqında</a>
+    <a href="#maps">Xəritələr</a>
+    <a href="#weapons">Silahlar</a>
+    <a href="#modes">Rejimlər</a>
+    <a href="#download">YÜKLƏ</a>
+</nav>
+
+<header>
+    <h1>GRAND WIKI</h1>
+    <p style="font-size: 1.5rem;">Bütün Detalları ilə PUBG Mobile Dünyası</p>
+</header>
+
+<div class="content-wrap">
+    
+    <div class="wiki-card" id="history">
+        <h2>Oyunun Tarixi və İnkişafı</h2>
+        <p>PUBG Mobile (PlayerUnknown's Battlegrounds), Brendan Greene-in yaratdığı Battle Royale konseptinin rəsmi mobil versiyadır. 2018-ci ildə Tencent Games tərəfindən Unreal Engine 4 mühərriki ilə hazırlanıb. Oyunun əsas məqsədi 100 oyunçu arasından sağ qalan sonuncu nəfər olmaqdır. İllər keçdikcə oyun təkcə döyüş yox, həm də sosial platformaya çevrilib.</p>
+    </div>
+
+    <div class="wiki-card" id="maps">
+        <h2>Rəsmi Döyüş Meydanları</h2>
+        <div class="maps-container">
+            <div class="map-item">
+                <img src="şəkillər/erangel.jpg" class="map-img" alt="Erangel">
+                <h3>Erangel</h3>
+                <p>8x8 km - Klassik xəritə. Meşələr, hərbi bazalar və kəndlər.</p>
+            </div>
+            <div class="map-item">
+                <img src="şəkillər/miramar.jpg" class="map-img" alt="Miramar">
+                <h3>Miramar</h3>
+                <p>8x8 km - Səhra xəritəsi. Snayper duelləri üçün ideal ərazi.</p>
+            </div>
+            <div class="map-item">
+                <img src="şəkillər/sanhok.jpg" class="map-img" alt="Sanhok">
+                <h3>Sanhok</h3>
+                <p>4x4 km - Tropik cəngəllik. Sürətli və yaxın döyüşlər.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="wiki-card" id="weapons">
+        <h2>Silah Arsenalı</h2>
+        <p>PUBG Mobile-da hər bir silahın özünəməxsus geri təpməsi (recoil) və zərər dərəcəsi var:</p>
+        <table>
+            <tr>
+                <th>Silah Tipi</th>
+                <th>Ən Yaxşı Silahlar</th>
+                <th>Zərər (Damage)</th>
+            </tr>
+            <tr>
+                <td>Avtomat (AR)</td>
+                <td>M416, AKM, Beryl M762</td>
+                <td>Yüksək</td>
+            </tr>
+            <tr>
+                <td>Snayper (SR)</td>
+                <td>AWM, M24, Kar98k</td>
+                <td>Maksimum</td>
+            </tr>
+            <tr>
+                <td>Hücum (SMG)</td>
+                <td>UMP45, Vector, UZI</td>
+                <td>Sürətli</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="wiki-card" id="modes">
+        <h2>Oyun Rejimləri</h2>
+        <ul>
+            <li><strong>Classic Mode:</strong> 100 oyunçuluq rütbəli və ya rütbəsiz sağ qalma mübarizəsi.</li>
+            <li><strong>Arena Mode:</strong> 4v4 TDM (Team Deathmatch) - cəld atışma təcrübəsi.</li>
+            <li><strong>Metro Royale:</strong> Tam fərqli bir talan və qaçış rejimi.</li>
+            <li><strong>World of Wonder:</strong> Oyunçuların öz xəritələrini yarada bildiyi yaradıcılıq rejimi.</li>
+        </ul>
+    </div>
+
+    <div class="download-hero" id="download">
+        <h2>BÜTÜN CİHAZLARDA OYNA!</h2>
+        <p>Aşağıdakı rəsmi linklərdən istifadə edərək dərhal döyüşə qoşul:</p>
+        
+        <div class="btn-container">
+            <a href="https://www.gameloop.com/tr/game/action/pubg-mobile-on-pc" target="_blank" class="dl-btn">
+                💻 GameLoop (PC)
+            </a>
+            <a href="https://play.google.com/store/apps/details?id=com.tencent.ig" target="_blank" class="dl-btn">
+                🤖 Android (Google Play)
+            </a>
+            <a href="https://apps.apple.com/us/app/pubg-mobile/id1330123889" target="_blank" class="dl-btn">
+                🍎 iOS (App Store)
+            </a>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 PUBG Mobile Grand Guide | Hazırladı: Nihat</p>
+</footer>
+
+</body>
+</html>
